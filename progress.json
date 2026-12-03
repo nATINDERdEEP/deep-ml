@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:41:10.043Z",
+  "generated_at": "2026-12-03T02:05:58.524Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -332,9 +332,9 @@
       "url": "https://www.deep-ml.com/labs/34",
       "path": "labs/0034-tinygrad-build-a-complete-training-loop",
       "first_solved_at": "2026-12-03T01:41:09.338Z",
-      "last_pushed_at": "2026-12-03T01:41:09.338Z",
+      "last_pushed_at": "2026-12-03T02:05:57.656Z",
       "language": "python",
-      "lines": 78
+      "lines": 73
     }
   }
 }
