@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:12:25.650Z",
+  "generated_at": "2026-12-05T06:25:22.229Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -346,6 +346,19 @@
       "path": "math/0063-arithmetic-intensity-of-matmul-vs-decode-attention",
       "first_solved_at": "2026-12-05T06:12:24.866Z",
       "last_pushed_at": "2026-12-05T06:12:24.866Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-05T06:25:21.288Z",
+      "last_pushed_at": "2026-12-05T06:25:21.288Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
