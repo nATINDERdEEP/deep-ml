@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:47:50.381Z",
+  "generated_at": "2026-12-05T08:46:03.866Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -372,6 +372,17 @@
       "last_pushed_at": "2026-12-05T06:47:49.494Z",
       "language": "python",
       "lines": 10
+    },
+    "math:163": {
+      "kind": "math",
+      "id": "163",
+      "title": "Tail Latency: Percentiles, Fan-Out and Why the Mean Lies",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/163",
+      "path": "math/0163-tail-latency-percentiles-fan-out-and-why-the-mean-lies",
+      "first_solved_at": "2026-12-05T08:46:03.164Z",
+      "last_pushed_at": "2026-12-05T08:46:03.164Z"
     }
   }
 }
