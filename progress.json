@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:24:16.686Z",
+  "generated_at": "2026-12-09T05:02:29.318Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -396,6 +396,19 @@
       "last_pushed_at": "2026-12-06T11:24:15.769Z",
       "language": "python",
       "lines": 60
+    },
+    "problem:1083": {
+      "kind": "problem",
+      "id": "1083",
+      "title": "Implement a Trie for Prefix Matching",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/1083",
+      "path": "problems/1083-implement-a-trie-for-prefix-matching",
+      "first_solved_at": "2026-12-09T05:02:25.592Z",
+      "last_pushed_at": "2026-12-09T05:02:25.592Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
