@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:45:58.379Z",
+  "generated_at": "2026-12-17T12:26:50.364Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -446,6 +446,19 @@
       "path": "math/0236-hybrid-attention-kv-cache-and-flops-reduction",
       "first_solved_at": "2026-12-12T21:45:57.662Z",
       "last_pushed_at": "2026-12-12T21:45:57.662Z"
+    },
+    "intuition:random-no-shows": {
+      "kind": "intuition",
+      "id": "random-no-shows",
+      "title": "Random no-shows",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/random-no-shows",
+      "path": "intuition/random-no-shows-random-no-shows",
+      "first_solved_at": "2026-12-17T12:26:49.551Z",
+      "last_pushed_at": "2026-12-17T12:26:49.551Z",
+      "language": "python",
+      "lines": 2
     }
   }
 }
