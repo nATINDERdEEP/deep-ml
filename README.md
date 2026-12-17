@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**37** solved · 20 problems · 2 labs · 11 math · 4 intuition
+**38** solved · 20 problems · 2 labs · 11 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -62,6 +62,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-05 | [solution](intuition/fair-share-fair-share) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-09 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
+| [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-17 | [solution](intuition/never-100-sure-never-be-100-sure) |
 | [Random no-shows](https://www.deep-ml.com/intuition/random-no-shows) | easy | 2026-12-17 | [solution](intuition/random-no-shows-random-no-shows) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-05 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 
